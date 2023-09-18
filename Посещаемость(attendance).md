@@ -27,3 +27,10 @@
 ## Защита
 
 - Для подтверждения присутствия студента, требуется ввод ФИО, совпадающее с данными в списке.
+
+## Стек технологий Backend
+
+- [fastify](https://fastify.dev/)
+- [mongodb](https://www.mongodb.com/)
+- [mongoosejs](https://mongoosejs.com/)
+
