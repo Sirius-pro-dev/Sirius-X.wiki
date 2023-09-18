@@ -4,14 +4,14 @@
 
 ```bash
 git checkout master
-git checkout -b feature/(название ветки)
+git checkout -b feature/(название-в-kebab-case)
 ```
 
 Окончание создания новой функции:
 
 ```bash
 git checkout master
-git merge feature/(название ветки)
+git merge feature/(название-в-kebab-case)
 ```
 
 # **Создание ветки исправления** 🔧
@@ -22,15 +22,15 @@ git merge feature/(название ветки)
 
 ```bash
 git checkout master
-git checkout -b fix/(название ветки)
+git checkout -b fix/(название-в-kebab-case)
 ```
 
 Завершение блока исправлений:
 
 ```bash
 git checkout master
-git merge fix/(название ветки)
-git branch -D fix/(название ветки)
+git merge fix/(название-в-kebab-case)
+git branch -D fix/(название-в-kebab-case)
 ```
 
 ## Формат комитов
