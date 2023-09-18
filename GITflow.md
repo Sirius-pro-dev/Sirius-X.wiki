@@ -14,8 +14,6 @@ git checkout master
 git merge feature/(название ветки)
 ```
 
----
-
 # **Создание ветки исправления** 🔧
 
 ## **Создание ветки исправления от master**
@@ -34,3 +32,9 @@ git checkout master
 git merge fix/(название ветки)
 git branch -D fix/(название ветки)
 ```
+
+## Формат комитов
+
+В качестве style guide мы используем [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
+
+### [Правила Pull Requests]()
