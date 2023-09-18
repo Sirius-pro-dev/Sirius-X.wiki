@@ -37,4 +37,4 @@ git branch -D fix/(название ветки)
 
 В качестве style guide мы используем [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
 
-### [Правила Pull Requests]()
+### [Правила Pull Requests](https://github.com/Sirius-pro-dev/Sirius-X/wiki/Pull-Request-Rules)
