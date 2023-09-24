@@ -26,12 +26,7 @@
 
 ## Защита
 
-- Для подтверждения присутствия студента, требуется ввод ФИО, совпадающее с данными в списке.
+- Перед любыми действиями, пользователь обязан войти в систему или зарегистрироваться(аутентифиция пользователя происходит при помощи jwt)
 
-## Стек технологий Backend
-
-- [fastify](https://fastify.dev/)
-- [mongodb](https://www.mongodb.com/)
-- [mongoosejs](https://mongoosejs.com/)
 
 ## [Ссылка на backend](https://github.com/Sirius-pro-dev/attendance-back)
