@@ -43,7 +43,14 @@
 - Списки проведенных занятий с фильтрами
 - Личный кабинет пользователя
 
+## Routing/URL map
 
+[Отметиться на сессия/Присоединиться к текущей сессии](https://www.figma.com/file/a6rlT1Zcb62Y8yfCYUnoL4/Sirius-X?type=design&node-id=111-73&mode=design&t=nn76EUDALIi3H61f-4) - `/attendance/accession`
 
+[Новая сессия.Создание](https://www.figma.com/file/a6rlT1Zcb62Y8yfCYUnoL4/Sirius-X?type=design&node-id=115-316&mode=design&t=nn76EUDALIi3H61f-4) - `/attendance/new-meeting`
+
+[Текущая сессия.Админ и Преподаватель](https://www.figma.com/file/a6rlT1Zcb62Y8yfCYUnoL4/Sirius-X?type=design&node-id=121-370&mode=design&t=nn76EUDALIi3H61f-4) - `/attendance/meeting/:id`
+
+[Админ](https://www.figma.com/file/a6rlT1Zcb62Y8yfCYUnoL4/Sirius-X?type=design&node-id=143-375&mode=design&t=nn76EUDALIi3H61f-4) - `/attendance/users`
 
 ## [Ссылка на backend](https://github.com/Sirius-pro-dev/attendance-back)
